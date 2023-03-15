@@ -1,4 +1,4 @@
-# Funcational Requirements
+# Functional Requirements
 
 1. User account creation and authentication: Users should be able to create an account, log in, and manage their profile information.
 2. Story and experience creation: Users should be able to create and share their personal stories and experiences in text format, attach images and geolocation data, and set privacy options for their posts.
@@ -12,7 +12,7 @@
 10. Content management system: The system should have a robust content management system to ensure that user-generated content is appropriate and complies with the terms of service.
 
 
-# Non-Funcational Requirements
+# Non-Functional Requirements
 
 1. Usability: The application should be easy to use and intuitive for users of all levels of technical expertise.
 2. Performance: The system should be able to handle a large volume of user-generated content and user interactions without experiencing significant performance issues.
