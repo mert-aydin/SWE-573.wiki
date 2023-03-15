@@ -8,4 +8,4 @@ Aside from the festival, the group also had the chance to explore Quebec's rich 
 
 Mert's time in Quebec was a transformative experience for him. He gained a new perspective on the world, improved his French language skills, and made lasting friendships with his classmates and teachers. As he returned to Izmir, he knew that he would never forget his time in Quebec and would always cherish the memories he made there.
 
-_Locations: [Quebec](https://www.google.com/maps/place/Quebec,+Canada)_
+_Locations: [Quebec, Canada](https://www.google.com/maps/place/Quebec,+Canada)_
