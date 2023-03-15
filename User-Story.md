@@ -7,3 +7,5 @@ The festival was an incredible experience for Mert. He saw many plays, all in Fr
 Aside from the festival, the group also had the chance to explore Quebec's rich history and culture. They visited museums, tried local cuisine, and even took part in winter sports like skiing and ice-skating.
 
 Mert's time in Quebec was a transformative experience for him. He gained a new perspective on the world, improved his French language skills, and made lasting friendships with his classmates and teachers. As he returned to Izmir, he knew that he would never forget his time in Quebec and would always cherish the memories he made there.
+
+_Locations: [Quebec](https://www.google.com/maps/place/Quebec,+Canada)_
