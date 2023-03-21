@@ -4,7 +4,7 @@
 # Feed Page
 ...
 
-# Create Post
+# Create Post Page
 ...
 
 # Post Detail Page
