@@ -1,5 +1,5 @@
 # Login Page
-![Storyverse](https://user-images.githubusercontent.com/22095755/226195205-8e9d69de-04c8-40ad-866b-96ed6bd7be89.png)
+![Storyverse](https://user-images.githubusercontent.com/22095755/226687958-ed4791da-633c-4162-9b0e-653da48ba935.png)
 
 # Feed Page
 ...
