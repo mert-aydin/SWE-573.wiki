@@ -4,6 +4,9 @@
 # Feed Page
 ...
 
+# Create Post
+...
+
 # Post Detail Page
 ...
 
